@@ -1,0 +1,12 @@
+[package]
+name = "elementor-prop-migrations-rs"
+version = "0.1.1"
+edition = "2024"
+description = "Applies declarative prop-type migrations to Elementor element data (port of PHP migration-interpreter + path-resolver)"
+license = "GPL-2.0"
+keywords = ["elementor", "wordpress", "migrations", "atomic-widgets"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
