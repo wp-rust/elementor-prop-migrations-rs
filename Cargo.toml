@@ -4,6 +4,7 @@ version = "0.1.1"
 edition = "2024"
 description = "Applies declarative prop-type migrations to Elementor element data (port of PHP migration-interpreter + path-resolver)"
 license = "GPL-2.0"
+repository = "https://github.com/wp-rust/elementor-prop-migrations-rs"
 keywords = ["elementor", "wordpress", "migrations", "atomic-widgets"]
 
 [dependencies]
